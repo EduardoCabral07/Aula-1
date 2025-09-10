@@ -1,4 +1,30 @@
 body{
     font-family: helvetica, sans-serif;
-    background-color: red;
+    padding: 20px;
 }
+
+form{
+    width: 300px;
+    padding: 20px;
+    border:4px solid green;
+    border-radius: 8px;
+}
+
+label{
+    font-weight: bold;
+}
+
+.caixa {
+    margin: 25px auto;
+    display: flex;/* define o elemento como flexível*/
+    justify-content: center;/*alinha os elementos filhos na direção do eixo principal*/
+    align-items: center;/*alinha os elementos filhos ao longo do eixo transversal*/
+    height: 100vh;/* o elemento vai ocupar 100% da altura do navegador*/
+    flex-direction: column;
+}
+
+form{
+    display: flex ;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;/*espaçamento entre campos*/
